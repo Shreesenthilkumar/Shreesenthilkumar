@@ -249,12 +249,6 @@ I am passionate about building scalable cloud-native applications, secure backen
 
 ---
 
-## 💡 Quote
-
-> *"Success is built one commit at a time. Keep learning, keep building, and never stop improving."*
-
----
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=120&section=footer"/>
 </p>
