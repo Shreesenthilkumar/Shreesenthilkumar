@@ -44,7 +44,6 @@ class Shree:
         "JavaScript",
         "MySQL",
         "PostgreSQL",
-        "MongoDB",
         "AWS Lambda",
         "Amazon S3",
         "IAM",
@@ -111,7 +110,6 @@ class Shree:
 
 * MySQL
 * PostgreSQL
-* MongoDB
 * SQL Server
 
 ### 🛠 Tools
