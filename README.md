@@ -1,155 +1,238 @@
-<section class="skills">
+# 👋 Hi, I'm SHREE SENTHILKUMAR
 
-    <h1 class="page-title">My <span>Skills</span></h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C8FF&center=true&vCenter=true&width=850&lines=Aspiring+Cloud+%26+DevOps+Engineer;Java+Backend+Developer;AWS+Cloud+Practitioner+Certified;Spring+Boot+Developer;Always+Learning+New+Technologies+🚀" />
+</p>
 
-    <!-- ================= Education ================= -->
+---
 
-    <div class="section-title">
-        <i class="fas fa-book"></i>
-        <h2>Education</h2>
-    </div>
+# 🧑‍💻 About Me
 
-    <div class="education-container">
+```python
+class Shree:
 
-        <div class="edu-card">
-            <h3>2023 – 2027</h3>
-            <h4>Bachelor of Engineering (EEE)</h4>
-            <p>Karpagam Institute of Technology, Coimbatore</p>
-            <p>CGPA: <strong>7.42 / 10</strong></p>
-        </div>
+    name = "SHREE SENTHILKUMAR"
+    location = "Tiruppur, Tamil Nadu, India 🇮🇳"
+    degree = "B.E. – Electrical & Electronics Engineering (2023–2027)"
+    college = "Karpagam Institute of Technology"
+    cgpa = 7.42
 
-        <div class="edu-card">
-            <h3>2023</h3>
-            <h4>Higher Secondary Certificate (HSC)</h4>
-            <p>Shri Vigneshwara Vidhayalaya MHSS</p>
-            <p>Percentage: <strong>73.5%</strong></p>
-        </div>
+    interests = [
+        "Cloud Computing",
+        "DevOps",
+        "Backend Development",
+        "AWS",
+        "System Design"
+    ]
 
-    </div>
+    stack = [
+        "Java",
+        "JavaScript",
+        "SQL",
+        "Spring Boot",
+        "REST APIs",
+        "JDBC",
+        "HTML",
+        "CSS",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "AWS Lambda",
+        "Amazon S3",
+        "IAM",
+        "CloudWatch",
+        "Amazon RDS",
+        "DynamoDB",
+        "Amazon Lex",
+        "Docker",
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Eclipse",
+        "IntelliJ IDEA"
+    ]
 
+    currently_learning = [
+        "Docker",
+        "CI/CD",
+        "Terraform",
+        "Linux",
+        "Advanced AWS Services"
+    ]
 
-    <!-- ================= Technical Skills ================= -->
+    fun_fact = "I enjoy building cloud applications that solve real-world problems ☁️"
 
-    <div class="section-title">
-        <i class="fas fa-tools"></i>
-        <h2>Technical Skills</h2>
-    </div>
+    def motto(self):
+        return "Learn. Build. Deploy. Repeat. 🚀"
+```
 
-    <div class="skills-grid">
+---
 
-        <!-- Programming -->
+# 🛠️ Tech Stack
 
-        <div class="skill-box">
-            <h3>Programming Languages</h3>
+## 💻 Programming Languages
 
-            <ul>
-                <li>Java</li>
-                <li>JavaScript</li>
-                <li>SQL</li>
-            </ul>
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,mysql" />
+</p>
 
-        </div>
+---
 
+## ⚙️ Backend Technologies
 
-        <!-- Backend -->
+<p>
+<img src="https://skillicons.dev/icons?i=spring" />
+</p>
 
-        <div class="skill-box">
+- Spring Boot
+- REST APIs
+- JDBC
 
-            <h3>Backend Technologies</h3>
+---
 
-            <ul>
-                <li>Spring Boot</li>
-                <li>REST APIs</li>
-                <li>JDBC</li>
-            </ul>
+## 🌐 Frontend Technologies
 
-        </div>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
+---
 
-        <!-- Frontend -->
+## ☁️ Cloud & DevOps
 
-        <div class="skill-box">
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker" />
+</p>
 
-            <h3>Frontend Technologies</h3>
+- AWS Lambda
+- Amazon S3
+- IAM
+- CloudWatch
+- DynamoDB
+- Amazon RDS
+- Amazon Lex
+- Docker
 
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-            </ul>
+---
 
-        </div>
+## 🗄️ Databases
 
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+</p>
 
-        <!-- Cloud -->
+- SQL Server
 
-        <div class="skill-box">
+---
 
-            <h3>Cloud & DevOps</h3>
+## 🧰 Tools
 
-            <ul>
-                <li>AWS Lambda</li>
-                <li>Amazon S3</li>
-                <li>AWS IAM</li>
-                <li>CloudWatch</li>
-                <li>DynamoDB</li>
-                <li>Amazon RDS</li>
-                <li>Amazon Lex</li>
-                <li>Docker</li>
-            </ul>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea" />
+</p>
 
-        </div>
+---
 
+# 📊 GitHub Stats
 
-        <!-- Database -->
+<p align="center">
 
-        <div class="skill-box">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shreesenthilkumar&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-            <h3>Databases</h3>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreesenthilkumar&layout=compact&theme=tokyonight&hide_border=true"/>
 
-            <ul>
-                <li>MySQL</li>
-                <li>PostgreSQL</li>
-                <li>MongoDB</li>
-                <li>SQL Server</li>
-            </ul>
+</p>
 
-        </div>
+---
 
+# 🔥 GitHub Streak
 
-        <!-- Core CS -->
+<p align="center">
 
-        <div class="skill-box">
+<img src="https://streak-stats.demolab.com?user=Shreesenthilkumar&theme=tokyonight&hide_border=true"/>
 
-            <h3>Core Computer Science</h3>
+</p>
 
-            <ul>
-                <li>Data Structures & Algorithms</li>
-                <li>Object-Oriented Programming</li>
-                <li>DBMS</li>
-                <li>Operating Systems</li>
-                <li>Computer Networks</li>
-            </ul>
+---
 
-        </div>
+# 📈 Contribution Graph
 
+<p align="center">
 
-        <!-- Tools -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shreesenthilkumar&theme=tokyo-night"/>
 
-        <div class="skill-box">
+</p>
 
-            <h3>Tools</h3>
+---
 
-            <ul>
-                <li>Git</li>
-                <li>GitHub</li>
-                <li>VS Code</li>
-                <li>Eclipse</li>
-                <li>IntelliJ IDEA</li>
-            </ul>
+# 💼 Projects
 
-        </div>
+| 🚀 Project | 🛠️ Technologies | ✨ Highlights |
+|------------|----------------|---------------|
+| **Smart Faculty & Lab Tracker System** | Spring Boot • JWT • MySQL • REST APIs | Secure faculty & lab management system with authentication, attendance, workload management, and scheduling. |
+| **PS2 Cafe Management System** | Java • Spring Boot • MySQL • HTML • CSS • JavaScript | Full-stack Café POS & Online Ordering System with inventory, payment, and kitchen workflow. |
+| **AWS Cost Optimizer Dashboard** | AWS Lambda • CloudWatch • S3 • DynamoDB | Serverless dashboard for monitoring AWS usage, costs, and cloud resource optimization. |
 
-    </div>
+---
 
-</section>
+# 🎓 Education
+
+| 🎓 Degree | 🏫 Institution | 📅 Year | 📊 Score |
+|-----------|---------------|---------|----------|
+| Bachelor of Engineering (EEE) | Karpagam Institute of Technology | 2023–2027 | CGPA: **7.42** |
+| Higher Secondary Certificate (HSC) | Shri Vigneshwara Vidhayalaya MHSS | 2023 | **73.5%** |
+
+---
+
+# 🏅 Certifications
+
+- ☁️ AWS Certified Cloud Practitioner
+- 🤖 IBM Design Thinking Practitioner
+- 💻 Problem Solving (SQL) – HackerRank
+- 🌐 Cisco IT Support
+- 🤖 Claude Code In Action – Anthropic
+
+---
+
+# 🌱 Currently Learning
+
+- ☁️ Advanced AWS Services
+- 🐳 Docker
+- ⚙️ CI/CD Pipelines
+- 🏗️ Terraform
+- 🐧 Linux Administration
+- 📐 System Design
+
+---
+
+# 📬 Connect With Me
+
+<p align="left">
+
+<a href="https://github.com/Shreesenthilkumar">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shree-senthilkumar">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:shreemanish413@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+📍 **Tiruppur, Tamil Nadu, India**
+
+📧 **shreemanish413@gmail.com**
+
+📱 **+91 9043235905**
+
+---
+
+<p align="center">
+
+### ⭐ *"Building scalable cloud solutions, one project at a time."* 🚀
+
+</p>
