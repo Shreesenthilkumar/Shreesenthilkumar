@@ -1,11 +1,5 @@
 # 👋 Hi, I'm SHREE SENTHILKUMAR
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C8FF&center=true&vCenter=true&width=850&lines=Aspiring+Cloud+%26+DevOps+Engineer;Java+Backend+Developer;AWS+Cloud+Practitioner+Certified;Spring+Boot+Developer;Always+Learning+New+Technologies+🚀" />
-</p>
-
 ---
-
 # 🧑‍💻 About Me
 
 ```python
